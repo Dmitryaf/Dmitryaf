@@ -6,15 +6,33 @@
 
 ### Trajectory
 
-A personal journal for daily notes, weekly and monthly reviews, and exploring changes over time. It works offline and syncs records across devices.
+An offline-first personal journal with optional sync across devices. Write a daily note, look back over the week or month, and choose one thing to try next. Your weekly plan stays visible alongside each new entry.
+
+Search notes, reviews, and experiment results in one place. Explore monthly trends in sleep, energy, or weight alongside key events.
 
 [Open the app](https://trajectory-life.ru) · [Source code](https://github.com/Dmitryaf/trajectory-life)
 
 <a href="assets/trajectory-today.webp">
-  <img src="assets/trajectory-today.webp" alt="Trajectory daily journal with a day note, weekly context, and optional fields for sleep and wellbeing" width="680">
+  <img src="assets/trajectory-today.webp" alt="Trajectory daily note with a plan carried over from the previous weekly review" width="680">
 </a>
 
-Vue 3 · TypeScript · Pinia · Dexie · Supabase
+<details>
+<summary>Sleep trends on desktop, weekly review and search on mobile</summary>
+
+<a href="assets/trajectory-trends.webp">
+  <img src="assets/trajectory-trends.webp" alt="Average sleep duration by month with markers for events over three months" width="680">
+</a>
+
+<a href="assets/trajectory-week.webp">
+  <img src="assets/trajectory-week.webp" alt="Mobile weekly review with category counts and links to daily highlights" width="320">
+</a>
+<a href="assets/trajectory-search.webp">
+  <img src="assets/trajectory-search.webp" alt="Mobile search for a walk finds a weekly reflection and a completed experiment" width="320">
+</a>
+
+</details>
+
+Vue 3 · TypeScript · Pinia · Dexie · Supabase · ECharts
 
 ### Inbox Point
 
