@@ -1,6 +1,6 @@
 # Dmitry Afonasenko
 
-[Telegram · @dmitry_tbp](https://t.me/dmitry_avg)
+[Telegram · @dmitry_avg](https://t.me/dmitry_avg)
 
 ## Applications
 
