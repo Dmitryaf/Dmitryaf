@@ -50,41 +50,54 @@ Java · Spring Boot · SQLite · React · TypeScript
 
 ### Dry Run
 
-An interview preparation app for software development, QA, infrastructure, data, and other IT roles. Build a study program from the question bank, your materials, and project reviews. Practice short or full interviews, revisit difficult questions, and explore your own projects through interactive maps and code examples.
+A self-hosted app for learning software development and preparing for technical interviews. Work through lessons at your own pace, ask an AI mentor about the code in front of you, and test JavaScript solutions in the browser.
 
-<a href="assets/prep-lab-intensive.png">
-  <img src="assets/prep-lab-intensive.png" alt="Dry Run focused study program with a Vue question, an answer editor, and progress" width="680">
+Build a study plan from questions asked at specific companies. Take a mock interview or walk through your own code and rehearse how a feature works and why you built it that way. Dry Run saves your progress locally in SQLite.
+
+<a href="assets/dry-run-lesson.webp">
+  <img src="assets/dry-run-lesson.webp" alt="A Java lesson on why two order keys can refer to the same HashMap entry, with a course outline and a code example" width="680">
 </a>
 
 <details>
-<summary>Interviews, question bank, practice, project views, and mobile</summary>
+<summary>Explore lessons, company prep, mock interviews, and project walkthroughs</summary>
 
-<a href="assets/prep-lab-dark-interview.png">
-  <img src="assets/prep-lab-dark-interview.png" alt="Dry Run interview modes, including a quick practice session and a full round" width="680">
+**Learning and practice**
+
+<a href="assets/dry-run-mentor.webp">
+  <img src="assets/dry-run-mentor.webp" alt="Sample AI mentor conversation about how a Java record implements equality for order keys" width="680">
 </a>
 
-<a href="assets/prep-lab-question-bank.png">
-  <img src="assets/prep-lab-question-bank.png" alt="Dry Run question bank filtered to the Node.js track" width="680">
+<a href="assets/dry-run-practice.webp">
+  <img src="assets/dry-run-practice.webp" alt="JavaScript editor with a solution that shares pending requests and passes all three tests" width="680">
 </a>
 
-<a href="assets/prep-lab-practice.png">
-  <img src="assets/prep-lab-practice.png" alt="Dry Run Vue practice task with a code example and related topics" width="680">
+**Interview preparation**
+
+<a href="assets/dry-run-questions.webp">
+  <img src="assets/dry-run-questions.webp" alt="React interview questions filtered by company in the question bank" width="680">
 </a>
 
-<a href="assets/prep-lab-dark-project-map.png">
-  <img src="assets/prep-lab-dark-project-map.png" alt="Dry Run interactive map of a sample notes project with the validation module selected" width="680">
+<a href="assets/dry-run-intensive.webp">
+  <img src="assets/dry-run-intensive.webp" alt="Preview of a React study plan with separate sessions for Yandex, T-Bank, VK, and Alfa-Bank" width="680">
 </a>
 
-<a href="assets/prep-lab-project-code.png">
-  <img src="assets/prep-lab-project-code.png" alt="Dry Run code viewer with a sample TypeScript validation function" width="680">
+<a href="assets/dry-run-interview.webp">
+  <img src="assets/dry-run-interview.webp" alt="A Vue mock interview with a draft answer about computed values and watchers in a shopping cart" width="680">
 </a>
 
-<a href="assets/prep-lab-dark-mobile.png">
-  <img src="assets/prep-lab-dark-mobile.png" alt="Dry Run mobile interview with a Node.js question and answer controls" width="300">
+**Project walkthrough**
+
+<a href="assets/dry-run-project.webp">
+  <img src="assets/dry-run-project.webp" alt="Sample project walkthrough showing how one PostgreSQL update prevents two customers from reserving the last item" width="680">
 </a>
 
-<a href="assets/prep-lab-generation-context.png">
-  <img src="assets/prep-lab-generation-context.png" alt="Dry Run selecting a note from the study library as context for the assistant" width="680">
+**On mobile**
+
+<a href="assets/dry-run-mobile-lesson.webp">
+  <img src="assets/dry-run-mobile-lesson.webp" alt="Mobile lesson with a step-by-step explanation of duplicate order keys" width="320">
+</a>
+<a href="assets/dry-run-mobile-practice.webp">
+  <img src="assets/dry-run-mobile-practice.webp" alt="Mobile QA exercise on testing the minimum and maximum quantity a customer can order" width="320">
 </a>
 
 </details>
