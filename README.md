@@ -8,8 +8,6 @@
 
 An offline-first personal journal with optional sync across devices. Write a daily note, look back over the week or month, and choose one thing to try next. Your weekly plan stays visible alongside each new entry.
 
-Search notes, reviews, and experiment results in one place. Explore monthly trends in sleep, energy, or weight alongside key events.
-
 [Open the app](https://trajectory-life.ru) · [Source code](https://github.com/Dmitryaf/trajectory-life)
 
 <a href="assets/trajectory-today.webp">
@@ -50,9 +48,9 @@ Java · Spring Boot · SQLite · React · TypeScript
 
 ### Dry Run
 
-A self-hosted app for learning software development and preparing for technical interviews. Work through lessons at your own pace, ask an AI mentor about the code in front of you, and test JavaScript solutions in the browser.
+A self-hosted app for learning software development and preparing for technical interviews. Work through lessons at your own pace, ask an AI mentor about the code in front of you
 
-Build a study plan from questions asked at specific companies. Take a mock interview or walk through your own code and rehearse how a feature works and why you built it that way. Dry Run saves your progress locally in SQLite.
+Build a study plan from questions asked at specific companies. Take a mock interview or walk through your own code and rehearse how a feature works and why you built it that way.
 
 <a href="assets/dry-run-lesson.webp">
   <img src="assets/dry-run-lesson.webp" alt="A Java lesson on why two order keys can refer to the same HashMap entry, with a course outline and a code example" width="680">
