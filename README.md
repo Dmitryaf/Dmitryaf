@@ -103,19 +103,3 @@ Build a study plan from questions asked at specific companies. Take a mock inter
 </details>
 
 Nuxt 4 · Vue 3 · TypeScript · Pinia · Nitro · SQLite
-
-### Projects Journal
-
-A local development journal for project goals, tasks, results, decisions, and reviews. Each project has a history of what happened and why. Use selected project context to discuss decisions and next steps with Codex.
-
-[Source code](https://github.com/Dmitryaf/projects-journal)
-
-<a href="assets/control-center-projects.png">
-  <img src="assets/control-center-projects.png" alt="Projects Journal overview with open tasks, recent results, and project summaries" width="680">
-</a>
-
-<a href="assets/control-center-task.png">
-  <img src="assets/control-center-task.png" alt="Projects Journal task list grouped by project" width="680">
-</a>
-
-React · TypeScript · Java · Spring Boot · SQLite
