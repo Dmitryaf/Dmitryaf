@@ -48,18 +48,22 @@ Java · Spring Boot · SQLite · React · TypeScript
 
 ### Dry Run
 
-A self-hosted app for learning software development and preparing for technical interviews. Work through lessons at your own pace, ask an AI mentor about the code in front of you
+Dry Run is a self-hosted app for learning software development and preparing for technical interviews. Pick a daily interview or build a study plan around questions asked at specific companies. Pause mid-answer and come back to your draft.
 
-Build a study plan from questions asked at specific companies. Take a mock interview or walk through your own code and rehearse how a feature works and why you built it that way.
-
-<a href="assets/dry-run-lesson.webp">
-  <img src="assets/dry-run-lesson.webp" alt="A Java lesson on why two order keys can refer to the same HashMap entry, with a course outline and a code example" width="680">
+<a href="assets/dry-run-cover.webp">
+  <img src="assets/dry-run-cover.webp" alt="Dry Run on desktop with a daily Java interview, five interview formats and a choice of when to review answers" width="680">
 </a>
 
 <details>
-<summary>Explore lessons, company prep, mock interviews, and project walkthroughs</summary>
+<summary>Explore lessons, practice, mock interviews, and project walkthroughs</summary>
 
 **Learning and practice**
+
+What happens when the same order arrives twice? A Java lesson explores how HashMap compares keys. The sample mentor conversation walks through the second insertion.
+
+<a href="assets/dry-run-lesson.webp">
+  <img src="assets/dry-run-lesson.webp" alt="Java course outline and a HashMap example with two keys for the same order" width="680">
+</a>
 
 <a href="assets/dry-run-mentor.webp">
   <img src="assets/dry-run-mentor.webp" alt="Sample AI mentor conversation about how a Java record implements equality for order keys" width="680">
@@ -72,7 +76,7 @@ Build a study plan from questions asked at specific companies. Take a mock inter
 **Interview preparation**
 
 <a href="assets/dry-run-questions.webp">
-  <img src="assets/dry-run-questions.webp" alt="React interview questions filtered by company in the question bank" width="680">
+  <img src="assets/dry-run-questions.webp" alt="JavaScript questions from Yandex interviews in the React question bank" width="680">
 </a>
 
 <a href="assets/dry-run-intensive.webp">
@@ -84,6 +88,8 @@ Build a study plan from questions asked at specific companies. Take a mock inter
 </a>
 
 **Project walkthrough**
+
+Follow a request through your own code and rehearse the design decisions behind it. In this example, two customers try to reserve the last item in stock.
 
 <a href="assets/dry-run-project.webp">
   <img src="assets/dry-run-project.webp" alt="Sample project walkthrough showing how one PostgreSQL update prevents two customers from reserving the last item" width="680">
