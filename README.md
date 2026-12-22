@@ -1,7 +1,5 @@
 # Дмитрий Афонасенко
 
-Fullstack-разработчик. Создаю веб-приложения, настольные приложения и сервисы.
-
 [Telegram · @dmitry_avg](https://t.me/dmitry_avg)
 
 [Orbit](#orbit) · [Траектория](#траектория) · [Dry Run](#dry-run) · [Inbox Point](#inbox-point)
