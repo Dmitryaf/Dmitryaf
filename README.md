@@ -1,37 +1,53 @@
 # Дмитрий Афонасенко
 
-[Telegram · @dmitry_avg](https://t.me/dmitry_avg)
+Fullstack-разработчик · [Telegram](https://t.me/dmitry_avg)
 
 [Orbit](#orbit) · [Траектория](#траектория) · [Dry Run](#dry-run) · [Inbox Point](#inbox-point)
 
 ## Orbit
 
-Приложение для организации рабочего пространства в Windows. Объединяет программы, проекты, задачи и заметки.
+Рабочее пространство для Windows. В одном окне можно запускать приложения, вести проекты и хранить заметки.
 
-[![Главный экран Orbit с разделами «Траектория», Dry Run и «Мастерская»](assets/orbit-home.jpg)](projects/orbit.md)
+В Мастерской можно собрать приложения и материалы для каждого занятия, вести задачи на доске и запускать сервисы проекта. В Orbit также есть библиотека, игровой раздел и локальный ИИ-помощник.
 
-[Мастерская и доска задач](projects/orbit.md)
+**Java · Spring Boot · React · TypeScript · SQLite · WebView2**
+
+[![Главный экран Orbit и игровая комната](assets/cover-orbit.jpg)](projects/orbit.md)
+
+[Мастерская, Библиотека и другие экраны](projects/orbit.md)
 
 ## Траектория
 
-Личный дневник с поиском по записям, обзорами за неделю и месяц, синхронизацией между устройствами.
+Личный дневник для записей о событиях, планах и самочувствии.
 
-[![Записи за день в Траектории](assets/trajectory-today.webp)](projects/trajectory.md)
+В дневнике можно отмечать сон, энергию и тренировки. Обзоры за неделю и месяц собирают записи за выбранный период, а графики показывают, как менялись показатели. Дневник работает без интернета и поддерживает синхронизацию между устройствами.
 
-[Открыть дневник](https://trajectory-life.ru) · [Галерея](projects/trajectory.md)
+**Vue 3 · TypeScript · Pinia · IndexedDB · Supabase · ECharts**
+
+[![Записи за день на компьютере и история дневника на телефоне](assets/cover-trajectory.jpg)](projects/trajectory.md)
+
+[Открыть дневник](https://trajectory-life.ru) · [Обзоры и статистика](projects/trajectory.md)
 
 ## Dry Run
 
 Платформа для самостоятельного обучения, практики и подготовки к собеседованиям.
 
-[![Пробное собеседование в Dry Run](assets/dry-run-interview.webp)](projects/dry-run.md)
+Программу занятий можно составить по своим материалам или выбрать из готовых. В Dry Run есть расписание, банк вопросов, практические задания и пробные интервью с разбором ответов. Разобраться в сложной теме помогает ИИ-наставник.
+
+**Nuxt · Vue 3 · TypeScript · Pinia · Nitro · SQLite**
+
+[![Пробное интервью и практическое задание на телефоне](assets/cover-dry-run.jpg)](projects/dry-run.md)
 
 [Расписание, вопросы и практика](projects/dry-run.md)
 
 ## Inbox Point
 
-Сервис для обработки обращений из Telegram и ВКонтакте. Команда отвечает клиентам в одной группе Telegram.
+Сервис для команд, которые принимают обращения клиентов в Telegram и ВКонтакте.
 
-[![Редактор ответов Inbox Point](assets/inbox-point-content.png)](projects/inbox-point.md)
+Сообщения из обоих мессенджеров поступают в одну закрытую группу Telegram. У каждого клиента своя тема, а ответы сотрудников возвращаются в исходный диалог. Через веб-интерфейс можно настроить меню и запись на занятия, посмотреть статистику и проверить доставку сообщений.
 
-[Галерея](projects/inbox-point.md) · [Исходный код](https://github.com/Dmitryaf/inbox-point)
+**Java · Spring Boot · React · TypeScript · SQLite**
+
+[![Редактор ответов и состояние каналов Inbox Point](assets/cover-inbox-point.jpg)](projects/inbox-point.md)
+
+[Как работает сервис](projects/inbox-point.md) · [Исходный код](https://github.com/Dmitryaf/inbox-point)
