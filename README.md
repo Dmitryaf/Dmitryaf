@@ -36,9 +36,9 @@ Fullstack-разработчик · [Telegram](https://t.me/dmitry_avg)
 
 **Nuxt · Vue 3 · TypeScript · Pinia · Nitro · SQLite**
 
-[![Пробное интервью и практическое задание на телефоне](assets/cover-dry-run.jpg)](projects/dry-run.md)
+[![Выбор интервью на компьютере и задача Java на телефоне](assets/cover-dry-run.jpg)](projects/dry-run.md)
 
-[Расписание, вопросы и практика](projects/dry-run.md)
+[Подготовка, разборы и интервью](projects/dry-run.md)
 
 ## Inbox Point
 
