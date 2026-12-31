@@ -35,3 +35,5 @@
 <img src="../assets/dry-run-mobile-practice.webp" alt="Условие задачи на Java и кнопка разбора на телефоне" width="320">
 
 [↑ К началу](#dry-run) · [Все проекты](../README.md)
+
+**Nuxt · Vue 3 · TypeScript · Pinia · Nitro · SQLite**

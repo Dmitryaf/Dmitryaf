@@ -29,3 +29,5 @@
 ![Состояние Telegram, VK и обработки сообщений](../assets/inbox-point-operations.png)
 
 [↑ К началу](#inbox-point) · [Все проекты](../README.md)
+
+**Java · Spring Boot · React · TypeScript · SQLite**

@@ -33,3 +33,5 @@
 На снимках показан вымышленный дневник.
 
 [Открыть дневник](https://trajectory-life.ru) · [Все проекты](../README.md)
+
+**Vue 3 · TypeScript · Pinia · IndexedDB · Supabase · ECharts**
